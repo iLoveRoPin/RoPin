@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "RoPin",
+  "version": "1.0.0",
+  "description": "Add a dynamic music clip badge with cover-reactive mesh gradients to Roblox profiles.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.roblox.com/*",
+    "https://itunes.apple.com/*",
+    "https://api.deezer.com/*",
+    "https://ropin-profiles-default-rtdb.europe-west1.firebasedatabase.app/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.roblox.com/*"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
